@@ -30,3 +30,8 @@ https://github.com/voloshinasonya/programming-basics/tree/main/practice-03
 # Практична робота №6. Вкладені цикли
 - Файл роботи: [practice-06/measurement_grid.py](https://github.com/voloshinasonya/programming-basics/tree/main/practice-06)
 - Запуск: `python practice-06/measurement_grid.py`
+
+# Практична робота №7. Функції
+
+- Файл роботи: [practice-07/calibration.py](practice-07/calibration.py)
+- Запуск: `python practice-07/calibration.py`
