@@ -17,3 +17,7 @@ print("Перша програма на Python успішно працює!")
 
 # Практична робота №3 Типи даних та вирази
 https://github.com/voloshinasonya/programming-basics/tree/main/practice-03
+
+# Практична робота №4. Розгалуження
+
+- Запуск: `python practice-04/signal_level.py`
