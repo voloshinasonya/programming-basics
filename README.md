@@ -26,3 +26,7 @@ https://github.com/voloshinasonya/programming-basics/tree/main/practice-03
 
 - Файл роботи: [practice-05/loops.py]
 - Запуск: `python practice-05/loops.py`
+
+# Практична робота №6. Вкладені цикли
+- Файл роботи: [practice-06/measurement_grid.py]()
+- Запуск: `python practice-06/measurement_grid.py`
