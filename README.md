@@ -21,3 +21,8 @@ https://github.com/voloshinasonya/programming-basics/tree/main/practice-03
 # Практична робота №4. Розгалуження
 
 - Запуск: `python practice-04/signal_level.py`
+
+# Практична робота №5. Цикли for і while
+
+- Файл роботи: [practice-05/loops.py]
+- Запуск: `python practice-05/loops.py`
