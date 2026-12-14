@@ -14,3 +14,5 @@ print("Перша програма на Python успішно працює!")
 
 - Папка роботи: `practice-02` (`wavelength.py`, `flowchart.png`)
 - Запуск: `python practice-02/wavelength.py`
+
+# Практична робота №3 Типи даних та вирази
