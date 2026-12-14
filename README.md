@@ -16,3 +16,4 @@ print("Перша програма на Python успішно працює!")
 - Запуск: `python practice-02/wavelength.py`
 
 # Практична робота №3 Типи даних та вирази
+https://github.com/voloshinasonya/programming-basics/tree/main/practice-03
