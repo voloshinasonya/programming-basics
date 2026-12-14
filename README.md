@@ -24,9 +24,9 @@ https://github.com/voloshinasonya/programming-basics/tree/main/practice-03
 
 # Практична робота №5. Цикли for і while
 
-- Файл роботи: [practice-05/loops.py]
+- Файл роботи: [practice-05/loops.py]()
 - Запуск: `python practice-05/loops.py`
 
 # Практична робота №6. Вкладені цикли
-- Файл роботи: [practice-06/measurement_grid.py]()
+- Файл роботи: [practice-06/measurement_grid.py](https://github.com/voloshinasonya/programming-basics/tree/main/practice-06)
 - Запуск: `python practice-06/measurement_grid.py`
